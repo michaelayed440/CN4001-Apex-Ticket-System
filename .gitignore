@@ -1,6 +1,0 @@
-# Compiled classes
-out/
-*.class
-
-# Runtime data: contains password hashes and customers' personal details - never upload to GitHub
-data/
