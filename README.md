@@ -71,10 +71,3 @@ stock is reduced, and the payment is written to the daily money log.
 - **Safe data files:** characters such as `|` and line breaks are rejected, so typed text cannot damage the files;
   damaged records are skipped instead of crashing the program.
 - `.gitignore` keeps the `data/` folder (hashes, phone numbers, addresses, revenue) out of GitHub.
-
-## Notes
-
-- Currency symbol: change `CURRENCY` in `Ui.java`.
-- If the program is run inside an IDE that has no console, the password cannot be hidden while typing.
-  In a normal terminal it is hidden.
-- Milestone 3 is not included yet.
